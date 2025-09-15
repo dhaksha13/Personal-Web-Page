@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhakshina KP - Portfolio</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif;}
+    body {background: #fdfefe; color: #2c3e50; line-height: 1.7;}
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(120deg, #2980b9, #8e44ad);
+      color: white;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+    header h1 {font-size: 2.8em; letter-spacing: 1px;}
+    header p {margin-top: 8px; font-size: 1.05em;}
+    nav {margin-top: 18px;}
+    nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 15px;
+      transition: 0.3s ease;
+    }
+    nav a:hover {background: #fff; color: #8e44ad;}
+
+    section {padding: 55px 20px; max-width: 1000px; margin: auto;}
+    h2 {
+      text-align: center; margin-bottom: 25px; font-size: 1.9em; color: #8e44ad;
+    }
+    h2::after {
+      content: ""; width: 70px; height: 3px; background: #2980b9;
+      display: block; margin: 8px auto 0;
+    }
+
+    ul {margin: 15px 0; padding-left: 22px;}
+    ul li {margin-bottom: 10px;}
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .project {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+      transition: transform 0.25s;
+    }
+    .project:hover {transform: translateY(-6px);}
+    .project h3 {color: #2980b9; margin-bottom: 8px;}
+
+    /* Contact */
+    form {
+      display: flex; flex-direction: column; gap: 12px;
+      max-width: 550px; margin: auto;
+    }
+    input, textarea {
+      padding: 12px; border-radius: 6px; border: 1px solid #bbb; font-size: 1em;
+    }
+    button {
+      padding: 12px; background: #8e44ad; border: none; border-radius: 6px;
+      font-weight: bold; color: white; cursor: pointer; transition: 0.3s;
+    }
+    button:hover {background: #2980b9;}
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 18px; background: #f4f7fb;
+      margin-top: 35px; border-top: 1.5px solid #ddd; color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Dhakshina KP</h1>
+    <p>B.Tech CSE (AIML, Specialization in Quantum Computing)</p>
+    <p>📞 7416570984 | 📧 <a href="mailto:dhakshinakp@gmail.com" style="color:white;">dhakshinakp@gmail.com</a></p>
+    <nav>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><b>Christ University</b> (2024–2027) — B.Tech CSE AIML (Quantum Computing Specialization), CGPA: 9/10</li>
+      <li><b>GHSS villadam</b> (2021–2023) — Senior Secondary, 88.3%</li>
+      <li><b> holy family CGHSS(2021) — Secondary Education, Marks: 526/600, Served as House Captain</li>
+    </ul>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Python Programming</li>
+      <li>Coursera: Computer Networks</li>
+      <li>Infosys: Networking Devices</li>
+      <li>MongoDB Developer Basics</li>
+      <li>Operating Systems</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>Java</li>
+      <li>C</li>
+      <li>SQL</li>
+      <li>Full Stack Development</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <h3 style="text-align:center; color:#2980b9; margin-bottom:15px;">Highlighted Projects</h3>
+    <div class="projects">
+      <div class="project">
+        <h3>Smart Health Tracker Insights (2025)</h3>
+        <p>Performed ML-driven analysis on 30,000+ wearable fitness records, identifying correlations among lifestyle, stress, and sleep for personalized recommendations.</p>
+      </div>
+     
+      <div class="project">
+        <h3>Student Placement Manager</h3>
+        <p>A complete system for managing placement activities — company registrations, student profiles, eligibility checks, interview schedules, and analytics dashboards.</p>
+      </div>
+    </div>
+
+    <div class="projects" style="margin-top:20px;">
+      <div class="project">
+        <h3>Library Management System</h3>
+        <p>Developed in Java & MySQL with features like login, book issue/return, and inventory management.</p>
+      </div>
+      <div class="project">
+        <h3>Student Record Management System</h3>
+        <p>Implemented with BST & AVL trees for efficient searching, insertion, and updates.</p>
+      </div>
+      <div class="project">
+        <h3>AI in Climate Change</h3>
+        <p>Python-based AI Assistant for weather forecasts & moisture-level predictions.</p>
+      </div>
+      <div class="project">
+        <h3>Automatic Irrigation System (Arduino)</h3>
+        <p>Designed with soil moisture sensors and pumps for automated water supply.</p>
+      </div>
+      <div class="project">
+        <h3>Travel Agency DBMS</h3>
+        <p>Python frontend + SQL backend system for handling travel bookings efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Gold Badge — HackerRank</li>
+      <li>Silver Badge — GeeksforGeeks</li>
+      <li>Networking Basics & AI Fundamentals (IBM & Cisco)</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Dhakshina KP | Portfolio Website</p>
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !message) {
+        alert("⚠ Please complete all fields before submitting.");
+      } else {
+        alert("✅ Thanks " + name + "! Your message has been successfully sent.");
+        this.reset();
+      }
+    });
+  </script>
+
+</body>
+</html>
